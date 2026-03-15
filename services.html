@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus AI Services | Features & Capabilities</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB', ś
+                        secondary: '#0F172A',
+                        accent: '#38BDF8',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="bg-secondary text-slate-300 font-sans antialiased overflow-x-hidden relative">
+
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed w-full z-50 transition-all duration-300 py-4 px-6 lg:px-12 border-b border-white/5 bg-secondary/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div
+                    class="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary/30 group-hover:shadow-primary/50 transition-all">
+                    N</div>
+                <span class="text-2xl font-bold tracking-tight text-white font-['Outfit']">Nexus<span
+                        class="text-primary">AI</span></span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-slate-300 hover:text-primary transition-colors">Home</a>
+                <a href="about.html" class="text-slate-300 hover:text-primary transition-colors">About</a>
+                <a href="index.html#features" class="text-slate-300 hover:text-primary transition-colors">Features</a>
+                <a href="services.html" class="text-primary font-medium transition-colors">Services</a>
+                <a href="portfolio.html" class="text-slate-300 hover:text-primary transition-colors">Portfolio</a>
+                <a href="blog.html" class="text-slate-300 hover:text-primary transition-colors">Blog</a>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="contact.html"
+                    class="px-6 py-2.5 rounded-full bg-gradient-primary text-white text-sm font-medium hover:opacity-90 transition-opacity flex items-center gap-2">Contact
+                    Us</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn"
+                class="md:hidden text-2xl text-white hover:text-primary transition-colors p-2"><i
+                    class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-secondary/95 backdrop-blur-xl translate-x-full transition-transform duration-300 flex flex-col pt-24 px-8">
+        <button id="close-menu-btn" class="absolute top-6 right-8 text-3xl text-slate-400 hover:text-white"><i
+                class="fas fa-times"></i></button>
+        <div class="flex flex-col space-y-6 text-xl font-medium">
+            <a href="index.html" class="text-slate-300 hover:text-white border-b border-white/10 pb-4">Home</a>
+            <a href="about.html" class="text-slate-300 hover:text-white border-b border-white/10 pb-4">About</a>
+            <a href="services.html" class="text-white border-b border-white/10 pb-4">Services</a>
+            <a href="portfolio.html" class="text-slate-300 hover:text-white border-b border-white/10 pb-4">Portfolio</a>
+            <a href="contact.html" class="text-slate-300 hover:text-white border-b border-white/10 pb-4">Contact</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-40 pb-20 relative overflow-hidden border-b border-white/5">
+        <div class="max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Our <span class="text-gradient">Services</span>
+            </h1>
+            <p class="text-xl text-slate-400">Comprehensive AI solutions for every discipline.</p>
+        </div>
+    </header>
+
+    <!-- Detailed Services Grid -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+            <!-- Service 1 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+                <div class="order-2 lg:order-1">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-gradient-primary flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-primary/30">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Code Generation & Auditing</h3>
+                    <p class="text-slate-400 text-lg mb-6">Automate boilerplate, construct complex algorithms, and
+                        instantly refactor legacy codebases using our fine-tuned coding models.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-primary"></i> <span>Supports 40+
+                                Programming Languages</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-primary"></i> <span>Real-time
+                                Security Vulnerability Scanning</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-primary"></i> <span>IDE
+                                Integrations (VS Code, IntelliJ)</span></li>
+                    </ul>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="card-glass border border-white/10 rounded-2xl p-6">
+                        <div class="flex items-center gap-2 mb-4 border-b border-white/10 pb-4">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                            <span class="text-slate-500 text-xs ml-2 font-mono">auth.js</span>
+                        </div>
+                        <pre class="text-sm font-mono text-slate-300 overflow-x-auto"><code><span class="text-accent">async function</span> <span class="text-blue-400">authenticateUser</span>(credentials) {
+  <span class="text-slate-500">// Generated by Nexus AI</span>
+  <span class="text-accent">try</span> {
+    <span class="text-accent">const</span> user = <span class="text-accent">await</span> db.users.find({ email: credentials.email });
+    <span class="text-accent">if</span> (!user) <span class="text-accent">throw</span> new <span class="text-blue-400">Error</span>(<span class="text-green-400">'User not found'</span>);
+    
+    <span class="text-accent">const</span> isValid = <span class="text-accent">await</span> bcrypt.compare(credentials.password, user.hash);
+    <span class="text-accent">return</span> isValid ? generateToken(user) : <span class="text-accent">null</span>;
+  } <span class="text-accent">catch</span> (err) {
+    logger.error(err);
+  }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+                <div class="order-1">
+                    <div
+                        class="aspect-video w-full rounded-2xl border border-white/10 bg-[url('https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')] bg-cover bg-center shadow-2xl relative overflow-hidden">
+                        <div class="absolute inset-0 bg-secondary/40"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div
+                                class="w-20 h-20 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white text-3xl">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-2 lg:pl-10">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-purple-500/30">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Creative Synthesis Studio</h3>
+                    <p class="text-slate-400 text-lg mb-6">Generate photorealistic images, stunning illustrations, and
+                        vector graphics from simple text prompts. Edit specific regions using our inpainting canvas.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-purple-400"></i> <span>8K
+                                Resolution Output</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-purple-400"></i>
+                            <span>Commercial Usage Rights</span>
+                        </li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-purple-400"></i>
+                            <span>Consistent Character Generation</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+                <div class="order-2 lg:order-1">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-emerald-500/30">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Predictive Analytics Engine</h3>
+                    <p class="text-slate-400 text-lg mb-6">Upload raw datasets and let Nexus instantly clean the data,
+                        identify trends, and project future outcomes with high confidence intervals.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i>
+                            <span>Automated Dashboard Creation</span>
+                        </li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i> <span>Anomaly
+                                Detection</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i> <span>Natural
+                                Language DB Querying</span></li>
+                    </ul>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="card-glass border border-white/10 rounded-2xl p-6 h-64 flex flex-col justify-between">
+                        <h4 class="text-white font-medium mb-4">Revenue Forecast vs Actual</h4>
+                        <div class="flex-grow flex items-end gap-2 shrink-0">
+                            <div
+                                class="w-1/6 bg-emerald-500/20 rounded-t h-1/4 hover:bg-emerald-500/40 transition-colors">
+                            </div>
+                            <div
+                                class="w-1/6 bg-emerald-500/30 rounded-t h-2/4 hover:bg-emerald-500/50 transition-colors">
+                            </div>
+                            <div
+                                class="w-1/6 bg-emerald-500/40 rounded-t h-3/4 hover:bg-emerald-500/60 transition-colors">
+                            </div>
+                            <div
+                                class="w-1/6 bg-emerald-500/60 rounded-t h-[60%] hover:bg-emerald-500/80 transition-colors">
+                            </div>
+                            <div class="w-1/6 bg-primary rounded-t h-full shadow-[0_0_15px_rgba(37,99,235,0.5)]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-10 pb-10 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 text-center text-slate-500 text-sm border-t border-white/5 pt-8">
+            <p>© 2024 Nexus AI Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
